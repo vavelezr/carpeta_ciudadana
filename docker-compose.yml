@@ -1,0 +1,13 @@
+version: "3.9"
+services:
+  auth:
+    build: ./auth-service
+    env_file: ./auth-service/.env
+    ports: ["8001:8080"]
+
+  transfer:
+    build: ./transfer-service
+    env_file: ./transfer-service/.env
+    volumes:
+      - ./transfer-service/storage:/app/storage
+    ports: ["8002:8080"]

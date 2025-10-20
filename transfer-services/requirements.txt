@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-jose[cryptography]
+pydantic-settings
+sqlalchemy
+httpx
+aiofiles
+python-multipart
+PyJWT

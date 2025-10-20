@@ -1,0 +1,28 @@
+# Entornos y caches
+__pycache__/
+*.pyc
+*.pyo
+
+# Entorno virtual
+.venv/
+venv/
+env/
+ENV/
+
+# Archivos de configuración locales / secretos
+.env
+.env.*      # .env.local, .env.production, etc.
+
+# Bases de datos locales
+*.db
+data.db
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Node / front
+node_modules/
+dist/
+build/
